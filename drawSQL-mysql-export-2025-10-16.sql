@@ -1,0 +1,6 @@
+CREATE TABLE `estudiante`(
+    `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `nombre` VARCHAR(255) NOT NULL,
+    `edad` INT NOT NULL,
+    `ciudad` VARCHAR(255) NOT NULL
+);
